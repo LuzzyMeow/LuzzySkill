@@ -1,0 +1,28 @@
+# Credentials, sessions, and credential-bearing local backups are never published.
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+!**/.env.template
+**/bili_cookie.txt
+**/cookies.txt
+**/cookies.json
+**/_update/magpie-backup/
+
+# Private key stores and machine identities.
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/id_rsa
+**/id_ed25519
+**/*.key
+
+# Two local how-to pages contain live-looking Magpie gateway values.
+/luzzy-sakura-frp/chapters/ch08-magpie-public-api.md
+/luzzy-sakura-frp/references/sources/12-magpie-integrate.md
+
+# OS metadata.
+.DS_Store
+Thumbs.db
+desktop.ini

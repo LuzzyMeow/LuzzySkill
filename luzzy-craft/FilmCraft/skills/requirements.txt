@@ -1,0 +1,8 @@
+# FilmCraft 技能包 Python 依赖（模型权重已随包携带，无需下载）
+# 实测环境：Windows + Python 3.13
+faster-whisper==1.2.1
+sherpa-onnx==2.0.3
+soundfile>=0.12.1
+numpy>=1.26
+# 可选：自带 ffmpeg 二进制；系统已装 ffmpeg 时可省略
+imageio-ffmpeg>=0.5.1

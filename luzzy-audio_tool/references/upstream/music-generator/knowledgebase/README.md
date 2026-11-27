@@ -1,0 +1,33 @@
+# Knowledge base
+
+Facts about music and sound: scales, rhythms, instrument physics, genre feel, formulas. Each file opens with
+front matter that says what it is and how far its numbers can be trusted; `status: unverified` means the values
+are practical starting points, not measurements.
+
+Read one file at a time. `scripts/research_kb.py` pulls the file a piece needs.
+
+| File | Use it for | Status |
+|---|---|---|
+| `cultures/african.md` | African polyrhythm, griot instruments and modern club tempo and groove values | unverified |
+| `cultures/arabic-desert-vocal.md` | Desert vocal formants, vowel bloom and maqam-safe chord voicings | unverified |
+| `cultures/arabic.md` | Maqam intervals, iqa'at cycles and Arab instrument ranges | unverified |
+| `cultures/brazil-turkic-mongolian.md` | Samba and bossa swing, Amazonian and Andean patterns, haka and throat singing | unverified |
+| `cultures/chinese-japanese.md` | Chinese and Japanese scales, instrument timbres and modern genre values | unverified |
+| `cultures/flutes.md` | Flute physics, breath and ornament rules, and per-flute DSP parameters | unverified |
+| `cultures/indian-film-fusion.md` | Rhythm-first layering, gamaka curves, tala grids and film-mix carving | unverified |
+| `cultures/pan-indian.md` | Hindustani thaats and taals, Punjabi, Rajasthani, Sufi and Bengali rhythms | unverified |
+| `cultures/tamil.md` | Tamil scales, gaana and kuthu feel, gamaka curves and tala grids | unverified |
+| `cultures/western.md` | Western harmony, groove timing and trailer conventions | unverified |
+| `cultures/world-other.md` | Humming formants, Celtic rhythms, Germanic motorik and Balkan metres | unverified |
+| `genre-and-feel/commercial-promo.md` | Commercial tempo, ducking and voice-over rules, musical-theatre build | unverified |
+| `genre-and-feel/dynamic-flow.md` | Section flow rules and lo-fi, ambient, horror, jazz, rock and game values | unverified |
+| `genre-and-feel/psychoacoustic-genre.md` | Genre and mood tempo, interval, timbre and reverb values | unverified |
+| `media/game-music.md` | Stem layers, transition modes and loop folding | unverified |
+| `media/game-sfx.md` | Hit variation, impact stages, footstep surfaces and interface tones | unverified |
+| `media/video-scoring.md` | Frame-locked tempo, hit windows and voice-over ducking bands | unverified |
+| `sound-design/audio-cloning.md` | Pitch, timbre, groove and room values read from a recording | unverified |
+| `sound-design/roughness.md` | Auditory roughness: level, masking, critical-band and register values, and the pair model | partly-sourced |
+| `sound-design/sfx-ambience.md` | Weather, bio-acoustic and street ambience models, and blending laws | unverified |
+| `sound-design/sfx-formulas.md` | The formulas behind `sound_model.py`, each labelled with where it came from | unverified |
+
+See `SCHEMA.md` for the header format and the rules a new file follows.

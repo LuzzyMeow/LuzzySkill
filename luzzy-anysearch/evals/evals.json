@@ -1,0 +1,102 @@
+{
+  "skill_name": "bili-video",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我看这个视频 https://www.bilibili.com/video/BV1MfYez2E2J",
+      "expected_output": "识别为 B站 视频请求，先确保登录态，然后运行 bili.mjs watch；产出标题/UP主/播放量等元数据、AI 或人工字幕（txt+srt）以及热门评论摘要。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这个视频讲了什么？BV1BbKw6XEWq",
+      "expected_output": "调用 bili.mjs info + subtitle，读取字幕内容后用自然语言总结视频讲了什么，而不是只回标题。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把 BV16vKb6YEqt 的 AI 字幕导成 srt 给我",
+      "expected_output": "运行 bili.mjs subtitle BV16vKb6YEqt --format srt，优先选 ai-zh 轨道，报告行数与输出文件路径。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "B站上 VRChat 改模相关的视频都有哪些？搜一下",
+      "expected_output": "运行 bili.mjs search \"VRChat 改模\"，输出清洗过 <em> 标签的标题列表（bvid/UP/播放量/链接）。",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "最近B站有什么热门视频？",
+      "expected_output": "运行 bili.mjs hot --limit 20，给出热门列表。",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "把 BV1MfYez2E2J 的封面和视频都下载下来",
+      "expected_output": "运行 bili.mjs cover 与 bili.mjs download（默认 --mp4 --qn 32 免 ffmpeg 或按清晰度需求用 DASH），报告文件路径与字节数。",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "这个视频的热门评论怎么说？顺便把二级评论也看看 https://www.bilibili.com/video/BV1MfYez2E2J",
+      "expected_output": "运行 bili.mjs comments BV1MfYez2E2J --limit 20 --replies 5，输出主评论与二级评论。",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "取字幕的时候提示 need_login_subtitle，怎么办？",
+      "expected_output": "诊断出缺少登录态，运行 scripts/get-cookie.mjs --save（Tabbit 路线），必要时提示用户到 https://www.tabbit.ai/ 下载 Tabbit 或手动设置 BILI_SESSDATA。",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "把 https://space.bilibili.com/2796549 这个 UP 主的所有投稿都列出来",
+      "expected_output": "运行 node scripts/bili.mjs space 2796549 --all（脚本内置 space 接口 /x/space/wbi/arc/search 的 WBI 签名并带登录 cookie；缺 cookie 会得到 HTTP 412 + HTML 错误页，报错文案已写明「= 缺 cookie，不需等风控」）（缺 cookie 会得到 HTTP 412 + HTML 错误页，补上即可，不要套用「-412 立即停止」红线；缺签名才是 -403）。API 走不通时改用 Tabbit 读渲染后的 DOM（卡片按 BV 去重）。参考 references/space-and-missing-subtitle.md §1。",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "BV1GXV96CEwM 这个视频的字幕取不到，说没有字幕轨道",
+      "expected_output": "判定为「该视频本身没有字幕」（不是登录/签名问题，重试无效，退出码 1）；改从 desc 找作者文档/图文站，用 scripts/site-grab.mjs 抓整站正文（robots.txt → sitemap.xml → 截 <main> 区间 → Markdown），不要猜 slug。参考 references/space-and-missing-subtitle.md §2–§3。",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "这个B站视频我想要高清无水印的版本，最好是 1080P 的，怎么下？https://www.bilibili.com/video/BV11asheUELH",
+      "expected_output": "先用 yt-dlp -F 看完整档位表再选，不要只看分辨率：1080P 的 H.264（30080，977k）码率可能高于 HEVC/AV1 档，按 TBR 选；视频档是 video-only，必须 -f \"30080+30280\" 配音频；4K/1080P 高码率需大会员，未登录时如实说明「需大会员登录态」而不是伪装高清；下载后 ffprobe 复核分辨率/帧率/码率、抽帧确认无水印。若源是 25fps，说明 B站 无 60fps 档，只能 -vf fps=60 帧复制并在交付时注明真实动态帧率。参考 references/yt-dlp-download.md。",
+      "files": []
+    }
+  ],
+  "trigger_evals": {
+    "positive": [
+      "帮我看这个视频",
+      "看看这个B站视频讲了啥 https://www.bilibili.com/video/BV1yUTm68E6e",
+      "帮我提取这个视频的AI字幕和简介 BV1MfYez2E2J",
+      "这个视频的热评能看看吗",
+      "在B站搜一下 VRChat 模型修复",
+      "最近B站什么视频火",
+      "把 BV16vKb6YEqt 的封面存下来",
+      "这个教程视频说了什么，我想照着改模",
+      "帮我把这个B站视频的字幕导成 srt",
+      "B站排行榜上有什么好玩的",
+      "把 B站上 VRLearn 的投稿都列出来",
+      "这个视频没字幕，看看作者配套的图文版教程",
+      "帮我把这个教程文档站整站抓下来",
+      "帮我把这个B站视频下个1080P无水印的"
+    ],
+    "negative": [
+      "帮我把这个 YouTube 视频下载下来",
+      "这段话帮我翻译成英文",
+      "帮我看看 <VRCHAT_ROOT>\\改模素材 里有哪些文件",
+      "把这个 PDF 的内容总结一下",
+      "写一个遍历数组的 TypeScript 函数",
+      "帮我订一张明天的高铁票",
+      "把这份周报整理成 Word",
+      "解释一下什么是 WBI 签名",
+      "看看这个 https://github.com/anthropics/skills 里有什么",
+      "这段 Python 代码为什么报错"
+    ]
+  },
+  "notes": "positive 用例覆盖用户指定的触发语（“帮我看这个视频”等）；negative 用例刻意贴近误触发面（其它平台视频、翻译、本地文件、写代码），用于校准 description 是否过于宽泛。"
+}

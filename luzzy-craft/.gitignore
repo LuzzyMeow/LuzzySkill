@@ -1,0 +1,28 @@
+# ---- 官方便携二进制（约 1.33 GB）：用 GitHub Release 重新下载，不进仓库 ----
+/*/*.exe
+/PdfCraft/models/
+
+# ---- 个人数据与工作区 ----
+/ArtCraft-Workspace/*
+!/ArtCraft-Workspace/.gitkeep
+/*Data/
+/FilmCraft/data/
+
+# ---- 升级缓存与旧版备份（旧版约 1.27 GB）----
+/_update/cache/
+/_update/staging/
+/_update/old/
+/_update/__pycache__/
+
+# ---- magpie 配置备份含 clientSecret，绝不入库 ----
+/_update/magpie-backup/
+
+# ---- 上游源码镜像：各自有 .git，按需 git clone（见 references/05-updating.md §4）----
+/vendor/upstream/*
+
+# ---- 编辑器/系统杂物 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

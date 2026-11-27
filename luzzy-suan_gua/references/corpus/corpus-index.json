@@ -1,0 +1,824 @@
+{
+  "generatedAt": "2026-11-19T16:44:13.128Z",
+  "license": "原文 PD-old；维基文库站点条款 CC BY-SA 4.0（转载需署名 + 同许可）",
+  "books": {
+    "周易": {
+      "source": "https://zh.wikisource.org/wiki/周易",
+      "edition": "通行本（王弼本编次）",
+      "hexagrams": 64,
+      "wings": 9,
+      "yaoWei": 386,
+      "chars": 45467,
+      "merged": "zhouyi/周易_經傳白文.txt",
+      "entries": [
+        {
+          "order": 1,
+          "name": "乾",
+          "file": "raw/01_乾.txt",
+          "rawFile": "raw/01_乾.wikitext",
+          "chars": 1385,
+          "yao": 7,
+          "sha256": "3708070a8d7d64a5"
+        },
+        {
+          "order": 2,
+          "name": "坤",
+          "file": "raw/02_坤.txt",
+          "rawFile": "raw/02_坤.wikitext",
+          "chars": 713,
+          "yao": 7,
+          "sha256": "395c26f88eef96fd"
+        },
+        {
+          "order": 3,
+          "name": "屯",
+          "file": "raw/03_屯.txt",
+          "rawFile": "raw/03_屯.wikitext",
+          "chars": 308,
+          "yao": 6,
+          "sha256": "4c4be27392750761"
+        },
+        {
+          "order": 4,
+          "name": "蒙",
+          "file": "raw/04_蒙.txt",
+          "rawFile": "raw/04_蒙.wikitext",
+          "chars": 304,
+          "yao": 6,
+          "sha256": "f996706c3217af88"
+        },
+        {
+          "order": 5,
+          "name": "需",
+          "file": "raw/05_需.txt",
+          "rawFile": "raw/05_需.wikitext",
+          "chars": 313,
+          "yao": 6,
+          "sha256": "6253fcd678c93555"
+        },
+        {
+          "order": 6,
+          "name": "訟",
+          "file": "raw/06_訟.txt",
+          "rawFile": "raw/06_訟.wikitext",
+          "chars": 325,
+          "yao": 6,
+          "sha256": "18a5d230ee2dd07f"
+        },
+        {
+          "order": 7,
+          "name": "師",
+          "file": "raw/07_師.txt",
+          "rawFile": "raw/07_師.wikitext",
+          "chars": 301,
+          "yao": 6,
+          "sha256": "ecdaf038c9e903c4"
+        },
+        {
+          "order": 8,
+          "name": "比",
+          "file": "raw/08_比.txt",
+          "rawFile": "raw/08_比.wikitext",
+          "chars": 298,
+          "yao": 6,
+          "sha256": "bb1300f8353ec675"
+        },
+        {
+          "order": 9,
+          "name": "小畜",
+          "file": "raw/09_小畜.txt",
+          "rawFile": "raw/09_小畜.wikitext",
+          "chars": 280,
+          "yao": 6,
+          "sha256": "059fba7624ebd625"
+        },
+        {
+          "order": 10,
+          "name": "履",
+          "file": "raw/10_履.txt",
+          "rawFile": "raw/10_履.wikitext",
+          "chars": 292,
+          "yao": 6,
+          "sha256": "4601692dca8b4322"
+        },
+        {
+          "order": 11,
+          "name": "泰",
+          "file": "raw/11_泰.txt",
+          "rawFile": "raw/11_泰.wikitext",
+          "chars": 334,
+          "yao": 6,
+          "sha256": "51e6ab5d18126855"
+        },
+        {
+          "order": 12,
+          "name": "否",
+          "file": "raw/12_否.txt",
+          "rawFile": "raw/12_否.wikitext",
+          "chars": 292,
+          "yao": 6,
+          "sha256": "f262cfea85d36059"
+        },
+        {
+          "order": 13,
+          "name": "同人",
+          "file": "raw/13_同人.txt",
+          "rawFile": "raw/13_同人.wikitext",
+          "chars": 312,
+          "yao": 6,
+          "sha256": "87f267bf655d6e8d"
+        },
+        {
+          "order": 14,
+          "name": "大有",
+          "file": "raw/14_大有.txt",
+          "rawFile": "raw/14_大有.wikitext",
+          "chars": 271,
+          "yao": 6,
+          "sha256": "b45763c490af109d"
+        },
+        {
+          "order": 15,
+          "name": "謙",
+          "file": "raw/15_謙.txt",
+          "rawFile": "raw/15_謙.wikitext",
+          "chars": 292,
+          "yao": 6,
+          "sha256": "b40cd169cbf6fd8e"
+        },
+        {
+          "order": 16,
+          "name": "豫",
+          "file": "raw/16_豫.txt",
+          "rawFile": "raw/16_豫.wikitext",
+          "chars": 299,
+          "yao": 6,
+          "sha256": "0509baea37b10c0d"
+        },
+        {
+          "order": 17,
+          "name": "隨",
+          "file": "raw/17_隨.txt",
+          "rawFile": "raw/17_隨.wikitext",
+          "chars": 278,
+          "yao": 6,
+          "sha256": "19e5d31e5f86822f"
+        },
+        {
+          "order": 18,
+          "name": "蠱",
+          "file": "raw/18_蠱.txt",
+          "rawFile": "raw/18_蠱.wikitext",
+          "chars": 277,
+          "yao": 6,
+          "sha256": "3c24a87b313a4270"
+        },
+        {
+          "order": 19,
+          "name": "臨",
+          "file": "raw/19_臨.txt",
+          "rawFile": "raw/19_臨.wikitext",
+          "chars": 258,
+          "yao": 6,
+          "sha256": "cec4e8461b90cc7b"
+        },
+        {
+          "order": 20,
+          "name": "觀",
+          "file": "raw/20_觀.txt",
+          "rawFile": "raw/20_觀.wikitext",
+          "chars": 266,
+          "yao": 6,
+          "sha256": "267349db28991deb"
+        },
+        {
+          "order": 21,
+          "name": "噬嗑",
+          "file": "raw/21_噬嗑.txt",
+          "rawFile": "raw/21_噬嗑.wikitext",
+          "chars": 250,
+          "yao": 6,
+          "sha256": "fb7384e6550a90b0"
+        },
+        {
+          "order": 22,
+          "name": "賁",
+          "file": "raw/22_賁.txt",
+          "rawFile": "raw/22_賁.wikitext",
+          "chars": 284,
+          "yao": 6,
+          "sha256": "80e02c9fe8b0284c"
+        },
+        {
+          "order": 23,
+          "name": "剝",
+          "file": "raw/23_剝.txt",
+          "rawFile": "raw/23_剝.wikitext",
+          "chars": 259,
+          "yao": 6,
+          "sha256": "a8fe48eeac49b343"
+        },
+        {
+          "order": 24,
+          "name": "復",
+          "file": "raw/24_復.txt",
+          "rawFile": "raw/24_復.wikitext",
+          "chars": 303,
+          "yao": 6,
+          "sha256": "5104f9b54a49f80f"
+        },
+        {
+          "order": 25,
+          "name": "无妄",
+          "file": "raw/25_无妄.txt",
+          "rawFile": "raw/25_无妄.wikitext",
+          "chars": 295,
+          "yao": 6,
+          "sha256": "46638390d371ae7b"
+        },
+        {
+          "order": 26,
+          "name": "大畜",
+          "file": "raw/26_大畜.txt",
+          "rawFile": "raw/26_大畜.wikitext",
+          "chars": 260,
+          "yao": 6,
+          "sha256": "e23ee1380ca853f4"
+        },
+        {
+          "order": 27,
+          "name": "頤",
+          "file": "raw/27_頤.txt",
+          "rawFile": "raw/27_頤.wikitext",
+          "chars": 291,
+          "yao": 6,
+          "sha256": "d2aa3007e175f0a5"
+        },
+        {
+          "order": 28,
+          "name": "大過",
+          "file": "raw/28_大過.txt",
+          "rawFile": "raw/28_大過.wikitext",
+          "chars": 279,
+          "yao": 6,
+          "sha256": "4b29e7c471dfedf2"
+        },
+        {
+          "order": 29,
+          "name": "坎",
+          "file": "raw/29_坎.txt",
+          "rawFile": "raw/29_坎.wikitext",
+          "chars": 306,
+          "yao": 6,
+          "sha256": "6d5ac8c8f95ba8c9"
+        },
+        {
+          "order": 30,
+          "name": "離",
+          "file": "raw/30_離.txt",
+          "rawFile": "raw/30_離.wikitext",
+          "chars": 279,
+          "yao": 6,
+          "sha256": "2c929bf8915141ba"
+        },
+        {
+          "order": 31,
+          "name": "咸",
+          "file": "raw/31_咸.txt",
+          "rawFile": "raw/31_咸.wikitext",
+          "chars": 297,
+          "yao": 6,
+          "sha256": "05169822189f51fa"
+        },
+        {
+          "order": 32,
+          "name": "恒",
+          "file": "raw/32_恒.txt",
+          "rawFile": "raw/32_恒.wikitext",
+          "chars": 325,
+          "yao": 6,
+          "sha256": "f463d6c773530668"
+        },
+        {
+          "order": 33,
+          "name": "遯",
+          "file": "raw/33_遯.txt",
+          "rawFile": "raw/33_遯.wikitext",
+          "chars": 259,
+          "yao": 6,
+          "sha256": "7489ea464ca7d51c"
+        },
+        {
+          "order": 34,
+          "name": "大壯",
+          "file": "raw/34_大壯.txt",
+          "rawFile": "raw/34_大壯.wikitext",
+          "chars": 272,
+          "yao": 6,
+          "sha256": "366e0120162569e2"
+        },
+        {
+          "order": 35,
+          "name": "晉",
+          "file": "raw/35_晉.txt",
+          "rawFile": "raw/35_晉.wikitext",
+          "chars": 282,
+          "yao": 6,
+          "sha256": "3948c76178b93bc4"
+        },
+        {
+          "order": 36,
+          "name": "明夷",
+          "file": "raw/36_明夷.txt",
+          "rawFile": "raw/36_明夷.wikitext",
+          "chars": 307,
+          "yao": 6,
+          "sha256": "a21a91dbbc9bf19f"
+        },
+        {
+          "order": 37,
+          "name": "家人",
+          "file": "raw/37_家人.txt",
+          "rawFile": "raw/37_家人.wikitext",
+          "chars": 290,
+          "yao": 6,
+          "sha256": "7bcb0348a39200da"
+        },
+        {
+          "order": 38,
+          "name": "睽",
+          "file": "raw/38_睽.txt",
+          "rawFile": "raw/38_睽.wikitext",
+          "chars": 342,
+          "yao": 6,
+          "sha256": "df79ba5ccb59abbc"
+        },
+        {
+          "order": 39,
+          "name": "蹇",
+          "file": "raw/39_蹇.txt",
+          "rawFile": "raw/39_蹇.wikitext",
+          "chars": 278,
+          "yao": 6,
+          "sha256": "e7496b4c791808f0"
+        },
+        {
+          "order": 40,
+          "name": "解",
+          "file": "raw/40_解.txt",
+          "rawFile": "raw/40_解.wikitext",
+          "chars": 309,
+          "yao": 6,
+          "sha256": "514e5122da2c7a04"
+        },
+        {
+          "order": 41,
+          "name": "損",
+          "file": "raw/41_損.txt",
+          "rawFile": "raw/41_損.wikitext",
+          "chars": 320,
+          "yao": 6,
+          "sha256": "89dccb4bd63ba4fe"
+        },
+        {
+          "order": 42,
+          "name": "益",
+          "file": "raw/42_益.txt",
+          "rawFile": "raw/42_益.wikitext",
+          "chars": 341,
+          "yao": 6,
+          "sha256": "005c1e30b3839e53"
+        },
+        {
+          "order": 43,
+          "name": "夬",
+          "file": "raw/43_夬.txt",
+          "rawFile": "raw/43_夬.wikitext",
+          "chars": 329,
+          "yao": 6,
+          "sha256": "30f48a8824b50c08"
+        },
+        {
+          "order": 44,
+          "name": "姤",
+          "file": "raw/44_姤.txt",
+          "rawFile": "raw/44_姤.wikitext",
+          "chars": 286,
+          "yao": 6,
+          "sha256": "be68a02c0da39c27"
+        },
+        {
+          "order": 45,
+          "name": "萃",
+          "file": "raw/45_萃.txt",
+          "rawFile": "raw/45_萃.wikitext",
+          "chars": 320,
+          "yao": 6,
+          "sha256": "184e0191b490e031"
+        },
+        {
+          "order": 46,
+          "name": "升",
+          "file": "raw/46_升.txt",
+          "rawFile": "raw/46_升.wikitext",
+          "chars": 244,
+          "yao": 6,
+          "sha256": "7313b46fbe2295a4"
+        },
+        {
+          "order": 47,
+          "name": "困",
+          "file": "raw/47_困.txt",
+          "rawFile": "raw/47_困.wikitext",
+          "chars": 358,
+          "yao": 6,
+          "sha256": "1e0b0e272ddc041d"
+        },
+        {
+          "order": 48,
+          "name": "井",
+          "file": "raw/48_井.txt",
+          "rawFile": "raw/48_井.wikitext",
+          "chars": 293,
+          "yao": 6,
+          "sha256": "50226f39e131b442"
+        },
+        {
+          "order": 49,
+          "name": "革",
+          "file": "raw/49_革.txt",
+          "rawFile": "raw/49_革.wikitext",
+          "chars": 316,
+          "yao": 6,
+          "sha256": "2742b3bef07b1bdf"
+        },
+        {
+          "order": 50,
+          "name": "鼎",
+          "file": "raw/50_鼎.txt",
+          "rawFile": "raw/50_鼎.wikitext",
+          "chars": 302,
+          "yao": 6,
+          "sha256": "e34e860ed06ead62"
+        },
+        {
+          "order": 51,
+          "name": "震",
+          "file": "raw/51_震.txt",
+          "rawFile": "raw/51_震.wikitext",
+          "chars": 322,
+          "yao": 6,
+          "sha256": "2b71ca822980712c"
+        },
+        {
+          "order": 52,
+          "name": "艮",
+          "file": "raw/52_艮.txt",
+          "rawFile": "raw/52_艮.wikitext",
+          "chars": 282,
+          "yao": 6,
+          "sha256": "c7d7920a95c27e9a"
+        },
+        {
+          "order": 53,
+          "name": "漸",
+          "file": "raw/53_漸.txt",
+          "rawFile": "raw/53_漸.wikitext",
+          "chars": 315,
+          "yao": 6,
+          "sha256": "d91e28c395bebdc1"
+        },
+        {
+          "order": 54,
+          "name": "歸妹",
+          "file": "raw/54_歸妹.txt",
+          "rawFile": "raw/54_歸妹.wikitext",
+          "chars": 311,
+          "yao": 6,
+          "sha256": "ed0668ca678ec1cd"
+        },
+        {
+          "order": 55,
+          "name": "豐",
+          "file": "raw/55_豐.txt",
+          "rawFile": "raw/55_豐.wikitext",
+          "chars": 361,
+          "yao": 6,
+          "sha256": "9fd9f223cfb1cab5"
+        },
+        {
+          "order": 56,
+          "name": "旅",
+          "file": "raw/56_旅.txt",
+          "rawFile": "raw/56_旅.wikitext",
+          "chars": 302,
+          "yao": 6,
+          "sha256": "22fe3b97a3c85ba3"
+        },
+        {
+          "order": 57,
+          "name": "巽",
+          "file": "raw/57_巽.txt",
+          "rawFile": "raw/57_巽.wikitext",
+          "chars": 277,
+          "yao": 6,
+          "sha256": "94a3f6f7e20fb4bd"
+        },
+        {
+          "order": 58,
+          "name": "兌",
+          "file": "raw/58_兌.txt",
+          "rawFile": "raw/58_兌.wikitext",
+          "chars": 235,
+          "yao": 6,
+          "sha256": "c83ec63eee722b5c"
+        },
+        {
+          "order": 59,
+          "name": "渙",
+          "file": "raw/59_渙.txt",
+          "rawFile": "raw/59_渙.wikitext",
+          "chars": 257,
+          "yao": 6,
+          "sha256": "0809008bfc546691"
+        },
+        {
+          "order": 60,
+          "name": "節",
+          "file": "raw/60_節.txt",
+          "rawFile": "raw/60_節.wikitext",
+          "chars": 260,
+          "yao": 6,
+          "sha256": "9cd01f7377688d4c"
+        },
+        {
+          "order": 61,
+          "name": "中孚",
+          "file": "raw/61_中孚.txt",
+          "rawFile": "raw/61_中孚.wikitext",
+          "chars": 281,
+          "yao": 6,
+          "sha256": "0b0ee0185c1c0bde"
+        },
+        {
+          "order": 62,
+          "name": "小過",
+          "file": "raw/62_小過.txt",
+          "rawFile": "raw/62_小過.wikitext",
+          "chars": 359,
+          "yao": 6,
+          "sha256": "b9275499f3b6607e"
+        },
+        {
+          "order": 63,
+          "name": "既濟",
+          "file": "raw/63_既濟.txt",
+          "rawFile": "raw/63_既濟.wikitext",
+          "chars": 276,
+          "yao": 6,
+          "sha256": "358a169e621c7f01"
+        },
+        {
+          "order": 64,
+          "name": "未濟",
+          "file": "raw/64_未濟.txt",
+          "rawFile": "raw/64_未濟.wikitext",
+          "chars": 282,
+          "yao": 6,
+          "sha256": "dab3a3aeb15d2cd7"
+        }
+      ],
+      "wingEntries": [
+        {
+          "order": 1,
+          "name": "彖",
+          "file": "raw/w1_彖.txt",
+          "rawFile": "raw/w1_彖.wikitext",
+          "chars": 4585,
+          "sha256": "f00799ca313ed1da"
+        },
+        {
+          "order": 2,
+          "name": "大象",
+          "file": "raw/w2_大象.txt",
+          "rawFile": "raw/w2_大象.wikitext",
+          "chars": 1301,
+          "sha256": "df32dbcf0b21e740"
+        },
+        {
+          "order": 3,
+          "name": "小象",
+          "file": "raw/w3_小象.txt",
+          "rawFile": "raw/w3_小象.wikitext",
+          "chars": 5418,
+          "sha256": "94045cd7d51779db4558b4ec64082cdf0390cdc1df04356656668606d0c428bd",
+          "revisionNote": "据 64 卦页「象曰」段重建（繁体，64 卦标题齐全，386 行），2026-11-20"
+        },
+        {
+          "order": 4,
+          "name": "文言",
+          "file": "raw/w4_文言.txt",
+          "rawFile": "raw/w4_文言.wikitext",
+          "chars": 2824,
+          "sha256": "f4ce7258b1b2915d"
+        },
+        {
+          "order": 5,
+          "name": "繫辭上",
+          "file": "raw/w5_繫辭上.txt",
+          "rawFile": "raw/w5_繫辭上.wikitext",
+          "chars": 2979,
+          "sha256": "2b3cf0f2d3b228f3"
+        },
+        {
+          "order": 6,
+          "name": "繫辭下",
+          "file": "raw/w6_繫辭下.txt",
+          "rawFile": "raw/w6_繫辭下.wikitext",
+          "chars": 2814,
+          "sha256": "892aabc33f16313adbe64d2ca3ddb4cded790bda095a59e1c67b79faf09bf4c1",
+          "revisionNote": "修正繫辭下「蓋取諸周易/夬」→「蓋取諸夬」后重算"
+        },
+        {
+          "order": 7,
+          "name": "說卦",
+          "file": "raw/w7_說卦.txt",
+          "rawFile": "raw/w7_說卦.wikitext",
+          "chars": 1391,
+          "sha256": "dbfd95fbae949f13"
+        },
+        {
+          "order": 8,
+          "name": "序卦",
+          "file": "raw/w8_序卦.txt",
+          "rawFile": "raw/w8_序卦.wikitext",
+          "chars": 1163,
+          "sha256": "235ed1c074a0df4b"
+        },
+        {
+          "order": 9,
+          "name": "雜卦",
+          "file": "raw/w9_雜卦.txt",
+          "rawFile": "raw/w9_雜卦.wikitext",
+          "chars": 706,
+          "sha256": "62287c24ef2f897f"
+        }
+      ],
+      "mergedSha256": "edf5d7f641a88f9c5d89ed2ffc583b11f7f7f3e8c9acdaee014f271bf419542d",
+      "revisionNote": "合并档同步：小象段按 64 卦页重建后全文重算（2026-11-20）；路径由 周易/ 改为 zhouyi/。"
+    },
+    "梅花易數": {
+      "source": "https://zh.wikisource.org/wiki/梅花易數",
+      "edition": "三卷十二篇整理本",
+      "volumes": 3,
+      "pian": 12,
+      "jie": 112,
+      "chars": 42682,
+      "merged": "meihua/梅花易數_三卷本.txt",
+      "entries": [
+        {
+          "order": 0,
+          "name": "序",
+          "file": "raw/序.txt",
+          "rawFile": "raw/00_目錄.wikitext",
+          "chars": 647,
+          "pian": 0,
+          "jie": 0,
+          "sha256": "cb65999431eefb42"
+        },
+        {
+          "order": 1,
+          "name": "卷一",
+          "file": "raw/卷一.txt",
+          "rawFile": "raw/卷一.wikitext",
+          "chars": 11681,
+          "pian": 3,
+          "jie": 45,
+          "sha256": "8ac6907ff53529c9"
+        },
+        {
+          "order": 2,
+          "name": "卷二",
+          "file": "raw/卷二.txt",
+          "rawFile": "raw/卷二.wikitext",
+          "chars": 16363,
+          "pian": 5,
+          "jie": 41,
+          "sha256": "04679710527756a2"
+        },
+        {
+          "order": 3,
+          "name": "卷三",
+          "file": "raw/卷三.txt",
+          "rawFile": "raw/卷三.wikitext",
+          "chars": 11568,
+          "pian": 4,
+          "jie": 26,
+          "sha256": "1cb5bbffcf60075d"
+        },
+        {
+          "order": 4,
+          "name": "附錄",
+          "file": "raw/附錄.txt",
+          "rawFile": "raw/00_目錄.wikitext",
+          "chars": 2251,
+          "pian": 0,
+          "jie": 0,
+          "sha256": "3fcbe1e8d5ddcbcb"
+        }
+      ]
+    },
+    "心源": {
+      "note": "本地彙集之易學/術數典籍 12 種，每檔首部自帶書名、可信度與來源 URL；不做頁級 section 拆分。",
+      "files": 12,
+      "chars": 365709,
+      "entries": [
+        {
+          "order": 1,
+          "file": "xinyuan/bushi-zhengzong.txt",
+          "chars": 104273,
+          "sha256": "d0a46d4285d1f9ea9f70bc4c70b7793832bff7a7855cbc2f8ba6f01653fb0fc7"
+        },
+        {
+          "order": 2,
+          "file": "xinyuan/huangji-jingshi-xuanjuan.txt",
+          "chars": 36842,
+          "sha256": "3ed4b5f23d00a0bfc70511debc56a7f62ce9760389d4ac77a4b139d18c90b740"
+        },
+        {
+          "order": 3,
+          "file": "xinyuan/huozhulin.txt",
+          "chars": 22521,
+          "sha256": "1cf6735ac073606291e705d03d42efb1d67098ff973ec99641f59bdcc6e5f2b8"
+        },
+        {
+          "order": 4,
+          "file": "xinyuan/jingshi-yizhuan.txt",
+          "chars": 29257,
+          "sha256": "6a1ea673046a38be94de6227121bb7dec493a42ac08a94a5198d68e1883faeff"
+        },
+        {
+          "order": 5,
+          "file": "xinyuan/siku-tiyao-jielu.txt",
+          "chars": 5768,
+          "sha256": "644fbef70c6025097fadc84336fceb51af74abb0fdb309f9c4790f08d3930d24"
+        },
+        {
+          "order": 6,
+          "file": "xinyuan/xingli-daquan-kaobianzhan.txt",
+          "chars": 5488,
+          "sha256": "a7548baee58198b2cbda71c2ddc21c6d62f41cf9aeb93aba2cb22f5d1cfe3959"
+        },
+        {
+          "order": 7,
+          "file": "xinyuan/yixue-xiangshu-lun-zhanfa.txt",
+          "chars": 1919,
+          "sha256": "27a9ef3e40654cb46f5642248c036e9a577242b5bcb749ba6c729341fe49a2a4"
+        },
+        {
+          "order": 8,
+          "file": "xinyuan/zengshan-buyi.txt",
+          "chars": 135475,
+          "sha256": "2beae0f55a43d1cabd4993f5807833512dd3785c2fb49a41c22135df90ff502f"
+        },
+        {
+          "order": 9,
+          "file": "xinyuan/zhouyi-benyi-shiyi.txt",
+          "chars": 1761,
+          "sha256": "7512582b6126b1ffc1a506e3e9ac0ea2f5b1421977bd8e30792edac469e97d6b"
+        },
+        {
+          "order": 10,
+          "file": "xinyuan/zhouyi-guzhanfa-chengjiong.txt",
+          "chars": 5844,
+          "sha256": "e4787a4e143554250b4f105844d4d34b4fcd860baea68a3761829c46f953c4f9"
+        },
+        {
+          "order": 11,
+          "file": "xinyuan/zhouyi-lueli.txt",
+          "chars": 7783,
+          "sha256": "2f3efd27d5baf22df1a7268177c1f2d0290a1e003f400ef03486f06f0a26347b"
+        },
+        {
+          "order": 12,
+          "file": "xinyuan/zuozhuan-guoyu-shili.txt",
+          "chars": 8778,
+          "sha256": "f4164eda4a738f16dde685b2979b1f46094cf4c58d03c0bbfc8d3dc32ee2e29f"
+        }
+      ]
+    }
+  },
+  "validation": {
+    "hexagrams64": true,
+    "yaoWei386": true,
+    "badPages": [],
+    "meihuaPian12": true,
+    "meihuaJie112": true,
+    "meihuaXuFu": true,
+    "w6LinkFixed": true,
+    "xiaoxiangTitles64": true,
+    "indexXinyuan": true
+  },
+  "revisedAt": "2026-11-19T16:44:13.128Z",
+  "revisionNote": "校对修订：补入梅花易数卷首《序》与卷末《附錄》；修正繫辭下「蓋取諸周易/夬」为「蓋取諸夬」。2026-11-20 修订：据 64 卦页「象曰」段重建小象（繁体，64 卦标题齐全，386 行）并同步合并档；修正繫辭下「蓋取諸周易/夬」→「蓋取諸夬」后重算；books.*.merged 路径改为 zhouyi/、meihua/；新增 books.心源（12 档）。"
+}

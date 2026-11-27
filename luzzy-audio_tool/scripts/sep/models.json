@@ -1,0 +1,145 @@
+{
+  "_comment": "Task->model routing table. Every entry was measured or sourced; see references/10-separation-routing.md for evidence.",
+  "meta": {
+    "updated": "2026-11-16",
+    "score_source": "audio_separator models-scores.json (median_scores) + msst docs/pretrained_models.md",
+    "note": "sdr here is the source-reported number; it is NOT comparable across different benchmark sets."
+  },
+  "tasks": {
+    "vocals": {
+      "label": "人声（主唱）",
+      "primary": {
+        "engine": "roformer",
+        "model": "model_bs_roformer_ep_317_sdr_12.9755.ckpt",
+        "stems": ["Vocals", "Instrumental"],
+        "sdr": 11.77,
+        "sdr_source": "audio_separator models-scores.json median_scores.vocals",
+        "measured": {
+          "device": "rocm",
+          "clip_s": 30,
+          "elapsed_s": 19.5,
+          "realtime_x": 1.54,
+          "peak_vram_mb": 4179
+        }
+      },
+      "fast": {
+        "engine": "demucs",
+        "model": "htdemucs",
+        "stems": ["drums", "bass", "other", "vocals"],
+        "sdr": 8.24,
+        "sdr_source": "msst docs/pretrained_models.md Multisong vocals",
+        "measured": {
+          "device": "rocm",
+          "clip_s": 30,
+          "elapsed_s": 10.83,
+          "realtime_x": 2.77,
+          "peak_vram_mb": 792
+        }
+      }
+    },
+    "instrumental": {
+      "label": "伴奏",
+      "primary": {
+        "engine": "roformer",
+        "model": "model_bs_roformer_ep_317_sdr_12.9755.ckpt",
+        "stems": ["Vocals", "Instrumental"],
+        "sdr": 16.45,
+        "sdr_source": "audio_separator models-scores.json median_scores.instrumental",
+        "note": "伴奏是互补轨，SDR 天然虚高，不代表更干净"
+      },
+      "fast": {
+        "engine": "demucs",
+        "model": "htdemucs",
+        "stems": ["drums", "bass", "other", "vocals"]
+      }
+    },
+    "karaoke": {
+      "label": "人声+伴奏（卡拉OK/去人声）",
+      "primary": {
+        "engine": "roformer",
+        "model": "mel_band_roformer_karaoke_gabox.ckpt",
+        "stems": ["Vocals", "Instrumental"],
+        "sdr": 8.69,
+        "sdr_source": "audio_separator models-scores.json median_scores.vocals (karaoke 口径)"
+      },
+      "fast": {
+        "engine": "demucs",
+        "model": "htdemucs_ft",
+        "stems": ["drums", "bass", "other", "vocals"]
+      }
+    },
+    "backing_vocals": {
+      "label": "和声/伴唱",
+      "primary": {
+        "engine": "roformer_two_pass",
+        "pass1_model": "model_bs_roformer_ep_317_sdr_12.9755.ckpt",
+        "pass2_model": "mel_band_roformer_karaoke_gabox.ckpt",
+        "stems": ["lead", "backing"],
+        "sdr_lead": 11.08,
+        "sdr_backing": 7.14,
+        "sdr_source": "MVSep karaoke leaderboard; audio_separator models-scores.json",
+        "note": "两遍：先把人声抽出来，再对干声跑 karaoke 模型，其 instrumental 输出即和声",
+        "measured": {
+          "device": "rocm",
+          "synthetic_case": {
+            "harmony": "+4 semitones, -6 dB (33% of lead energy)",
+            "lead_preserved_r2": 0.73,
+            "harmony_recovered_r2": 0.24,
+            "harmony_leak_into_lead_corr": 0.049,
+            "lead_leak_into_backing_corr": 0.591
+          },
+          "real_song_1_rms": "backing = 0.8% of vocals",
+          "real_song_2_rms": "backing = 2.8% of vocals",
+          "time_per_song_s": 256
+        }
+      },
+      "fallback": {
+        "engine": "demucs",
+        "model": "htdemucs",
+        "note": "退化为 4 轨，人声轨里主唱和和声混在一起"
+      }
+    },
+    "four_stems": {
+      "label": "四轨（鼓/贝斯/其他/人声）",
+      "primary": {
+        "engine": "demucs",
+        "model": "htdemucs",
+        "stems": ["drums", "bass", "other", "vocals"],
+        "sdr": 9.16,
+        "sdr_source": "msst docs Multisong avg",
+        "measured": {
+          "device": "rocm",
+          "clip_s": 30,
+          "elapsed_s": 10.83,
+          "realtime_x": 2.77,
+          "peak_vram_mb": 792
+        }
+      },
+      "quality": {
+        "engine": "msst",
+        "model": "scnet_xl_ihf",
+        "sdr": 10.08,
+        "sdr_source": "msst docs MUSDB test avg",
+        "status": "NOT_RUN_ON_THIS_MACHINE",
+        "blocker": "MIOpen batchnorm solver crashes on gfx1030 (ROCm); CPU-only otherwise"
+      }
+    },
+    "six_stems": {
+      "label": "六轨（+钢琴 +吉他）",
+      "primary": {
+        "engine": "demucs",
+        "model": "htdemucs_6s",
+        "stems": ["drums", "bass", "other", "vocals", "guitar", "piano"],
+        "sdr_guitar": 5.24,
+        "sdr_piano": 2.23,
+        "sdr_source": "TISMIR benchmark; demucs README itself warns piano has bleeding",
+        "measured": {
+          "device": "rocm",
+          "clip_s": 30,
+          "stems_ok": true
+        },
+        "warning": "piano 轨官方自认不可用；吉他勉强"
+      }
+    }
+  }
+}

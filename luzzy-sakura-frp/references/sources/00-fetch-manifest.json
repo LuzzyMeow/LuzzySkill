@@ -1,0 +1,130 @@
+[
+  {
+    "file": "01-docs-index.md",
+    "url": "https://doc.natfrp.com/",
+    "title": "首页",
+    "content_type": "text/html",
+    "characters": 2070,
+    "status": "OK"
+  },
+  {
+    "file": "02-frpc-usage.md",
+    "url": "https://doc.natfrp.com/frpc/usage.html",
+    "title": "frpc 基本使用指南",
+    "content_type": "text/html",
+    "characters": 16480,
+    "status": "OK"
+  },
+  {
+    "file": "03-launcher-usage.md",
+    "url": "https://doc.natfrp.com/launcher/usage.html",
+    "title": "SakuraFrp 启动器安装 / 使用指南",
+    "content_type": "text/html",
+    "characters": 15219,
+    "status": "OK"
+  },
+  {
+    "file": "04-launcher-manual.md",
+    "url": "https://doc.natfrp.com/launcher/manual.html",
+    "title": "SakuraFrp 启动器 3.0 用户手册",
+    "content_type": "text/html",
+    "characters": 6991,
+    "status": "OK"
+  },
+  {
+    "file": "05-launcher-remote-v2.md",
+    "url": "https://doc.natfrp.com/launcher/remote-v2.html",
+    "title": "SakuraFrp 启动器远程管理 V2 配置指南",
+    "content_type": "text/html",
+    "characters": 1779,
+    "status": "OK"
+  },
+  {
+    "file": "06-app-http.md",
+    "url": "https://doc.natfrp.com/app/http.html",
+    "title": "Web 应用穿透指南",
+    "content_type": "text/html",
+    "characters": 5877,
+    "status": "OK"
+  },
+  {
+    "file": "07-domain-bind.md",
+    "url": "https://doc.natfrp.com/bestpractice/domain-bind.html",
+    "title": "配置子域绑定功能",
+    "content_type": "text/html",
+    "characters": 3602,
+    "status": "OK"
+  },
+  {
+    "file": "08-frpc-auth.md",
+    "url": "https://doc.natfrp.com/bestpractice/frpc-auth.html",
+    "title": "配置访问认证功能",
+    "content_type": "text/html",
+    "characters": 3061,
+    "status": "OK"
+  },
+  {
+    "file": "09-frpc-ssl.md",
+    "url": "https://doc.natfrp.com/frpc/ssl.html",
+    "title": "配置 frpc 使用的 SSL 证书",
+    "content_type": "text/html",
+    "characters": 4641,
+    "status": "OK"
+  },
+  {
+    "file": "10-faq-frpc.md",
+    "url": "https://doc.natfrp.com/faq/frpc.html",
+    "title": "常见问题: frpc",
+    "content_type": "text/html",
+    "characters": 4544,
+    "status": "OK"
+  },
+  {
+    "file": "12-magpie-integrate.md",
+    "url": "https://usemagpie.ai/docs/integrate",
+    "title": "Integrate your app with a local OpenAI, Anthropic and Gemini gateway · magpie",
+    "content_type": "text/html",
+    "characters": 10708,
+    "status": "OK"
+  },
+  {
+    "file": "13-frpc-manual.md",
+    "url": "https://doc.natfrp.com/frpc/manual.html",
+    "title": "frpc 用户手册",
+    "content_type": "text/html",
+    "characters": 11646,
+    "status": "OK"
+  },
+  {
+    "file": "14-auto-https.md",
+    "url": "https://doc.natfrp.com/frpc/auto-https.html",
+    "title": "配置 frpc 的自动 HTTPS 功能",
+    "content_type": "text/html",
+    "characters": 2294,
+    "status": "OK"
+  },
+  {
+    "file": "15-frpc-systemd.md",
+    "url": "https://doc.natfrp.com/frpc/service/systemd.html",
+    "title": "systemd 配置 frpc 服务",
+    "content_type": "text/html",
+    "characters": 3286,
+    "status": "OK"
+  },
+  {
+    "file": "16-faq-launcher.md",
+    "url": "https://doc.natfrp.com/faq/launcher.html",
+    "title": "常见问题: SakuraFrp 启动器",
+    "content_type": "text/html",
+    "characters": 11186,
+    "status": "OK"
+  },
+  {
+    "file": "11-sakurafrp-openapi.yaml",
+    "url": "https://api.natfrp.com/docs/openapi.yaml",
+    "title": "SakuraFrp OpenAPI specification",
+    "content_type": "application/octet-stream",
+    "characters": 42985,
+    "status": "OK"
+  }
+]

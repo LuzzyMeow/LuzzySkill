@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "source": "《梅花易數》卷一 L148—L197、卷二 L353—L361",
+  "cases": [
+    {
+      "id": 1,
+      "name": "觀梅占",
+      "method": "time",
+      "params": {
+        "year_zhi": "辰",
+        "month": 12,
+        "day": 17,
+        "hour_zhi": "申"
+      },
+      "expect": {
+        "upper": "兌",
+        "lower": "離",
+        "dong": 1,
+        "ben": "革",
+        "hu_low": "巽",
+        "hu_up": "乾",
+        "bian": "咸"
+      },
+      "note": "兌金為體，離火克之；互巽木又逢乾兌克；變艮土生兌。應期原文作「明晚」，未用卦數。"
+    },
+    {
+      "id": 2,
+      "name": "牡丹占",
+      "method": "time",
+      "params": {
+        "year_zhi": "巳",
+        "month": 3,
+        "day": 16,
+        "hour_zhi": "卯"
+      },
+      "expect": {
+        "upper": "乾",
+        "lower": "巽",
+        "dong": 5,
+        "ben": "姤",
+        "hu_low": "乾",
+        "hu_up": "乾",
+        "bian": "鼎"
+      },
+      "note": "巽木為體，乾金克之，互見重乾。乾為馬，午時為離明之象。"
+    },
+    {
+      "id": 3,
+      "name": "鄰夜扣門借物占",
+      "method": "sound",
+      "params": {
+        "shang": 1,
+        "xia": 5,
+        "hour_zhi": "酉"
+      },
+      "expect": {
+        "upper": "乾",
+        "lower": "巽",
+        "dong": 4,
+        "ben": "姤",
+        "hu_low": "乾",
+        "hu_up": "乾",
+        "bian": "巽"
+      },
+      "note": "不以體用斷，以「乾金短、巽木長」取象，斷為斧。"
+    },
+    {
+      "id": 4,
+      "name": "今日動靜如何",
+      "method": "chars",
+      "params": {
+        "text": "今日動靜如何",
+        "split": 3,
+        "tones": true
+      },
+      "expect": {
+        "upper": "坤",
+        "lower": "巽",
+        "dong": 1,
+        "ben": "升",
+        "hu_low": "兌",
+        "hu_up": "震",
+        "bian": "泰"
+      },
+      "note": "平1上2去3入4；今平1、日入4、動去3=8坤；靜去3、如平1、何平1=5巽。"
+    },
+    {
+      "id": 5,
+      "name": "西林寺牌額占",
+      "method": "chars",
+      "params": {
+        "shang_zihua": 7,
+        "xia_zihua": 8
+      },
+      "expect": {
+        "upper": "艮",
+        "lower": "坤",
+        "dong": 3,
+        "ben": "剝",
+        "hu_low": "坤",
+        "hu_up": "坤",
+        "bian": "艮"
+      },
+      "note": "西7畫、林8畫，不加時。卷二 L22 引此例為「不拘體用」反例。"
+    },
+    {
+      "id": 6,
+      "name": "老人有憂色占",
+      "method": "duanfa",
+      "params": {
+        "wu": "老人",
+        "fang": "巽",
+        "hour_zhi": "卯"
+      },
+      "expect": {
+        "upper": "乾",
+        "lower": "巽",
+        "dong": 4,
+        "ben": "姤",
+        "hu_low": "乾",
+        "hu_up": "乾",
+        "bian": "巽"
+      },
+      "note": "1+5+4=10，÷6=4。行則應速，成卦數中分取半=5日。"
+    },
+    {
+      "id": 7,
+      "name": "少年有喜色占",
+      "method": "duanfa",
+      "params": {
+        "wu": "少年",
+        "fang": "離",
+        "hour_zhi": "午"
+      },
+      "expect": {
+        "upper": "艮",
+        "lower": "離",
+        "dong": 5,
+        "ben": "賁",
+        "hu_low": "坎",
+        "hu_up": "震",
+        "bian": "家人"
+      },
+      "note": "7+3+7=17，÷6=5。應期用成卦全數17日。"
+    },
+    {
+      "id": 8,
+      "name": "牛哀鳴占",
+      "method": "duanfa",
+      "params": {
+        "wu": "牛",
+        "fang": "坎",
+        "hour_zhi": "午"
+      },
+      "expect": {
+        "upper": "坤",
+        "lower": "坎",
+        "dong": 3,
+        "ben": "師",
+        "hu_low": "震",
+        "hu_up": "坤",
+        "bian": "升"
+      },
+      "note": "8+6+7=21，÷6=3。原文斷「二十一日內」而結果作「後二十日」。"
+    },
+    {
+      "id": 9,
+      "name": "雞悲鳴占",
+      "method": "duanfa",
+      "params": {
+        "wu": "雞",
+        "fang": "乾",
+        "hour_zhi": "卯"
+      },
+      "expect": {
+        "upper": "巽",
+        "lower": "乾",
+        "dong": 4,
+        "ben": "小畜",
+        "hu_low": "兌",
+        "hu_up": "離",
+        "bian": "乾"
+      },
+      "note": "5+1+4=10，÷6=4。斷十日。"
+    },
+    {
+      "id": 10,
+      "name": "枯枝墜地占",
+      "method": "duanfa",
+      "params": {
+        "wu": "枯木",
+        "fang": "兌",
+        "hour_zhi": "辰"
+      },
+      "expect": {
+        "upper": "離",
+        "lower": "兌",
+        "dong": 4,
+        "ben": "睽",
+        "hu_low": "離",
+        "hu_up": "坎",
+        "bian": "損"
+      },
+      "note": "3+2+5=10，÷6=4。斷十日。"
+    },
+    {
+      "id": 11,
+      "name": "田姓屋宅占",
+      "method": "time",
+      "params": {
+        "year_zhi": "寅",
+        "month": 12,
+        "day": 1,
+        "hour_zhi": "午",
+        "extra": 6
+      },
+      "expect": {
+        "upper": "坎",
+        "lower": "巽",
+        "dong": 5,
+        "ben": "井",
+        "hu_low": "兌",
+        "hu_up": "離",
+        "bian": "升"
+      },
+      "note": "全卦成數 6+5+3+2+8+5=29 年。"
+    },
+    {
+      "id": 12,
+      "name": "王姓屋宅占",
+      "method": "time",
+      "params": {
+        "year_zhi": "寅",
+        "month": 12,
+        "day": 1,
+        "hour_zhi": "午",
+        "extra": 4
+      },
+      "expect": {
+        "upper": "震",
+        "lower": "離",
+        "dong": 3,
+        "ben": "豐",
+        "hu_low": "巽",
+        "hu_up": "兌",
+        "bian": "震"
+      },
+      "note": "全卦成數 4+3+2+5+4+4=22 年。"
+    },
+    {
+      "id": 13,
+      "name": "韓姓屋宅占",
+      "method": "time",
+      "params": {
+        "year_zhi": "寅",
+        "month": 12,
+        "day": 1,
+        "hour_zhi": "午",
+        "extra": 21
+      },
+      "expect": {
+        "upper": "巽",
+        "lower": "震",
+        "dong": 2,
+        "ben": "益",
+        "hu_low": "坤",
+        "hu_up": "艮",
+        "bian": "中孚"
+      },
+      "note": "全卦成數 5+4+7+8+5+2=31 年。原文「余三為初爻」當作「三爻」。"
+    }
+  ]
+}

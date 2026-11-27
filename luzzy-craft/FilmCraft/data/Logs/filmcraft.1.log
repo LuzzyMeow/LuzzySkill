@@ -1,0 +1,11 @@
+2026-11-24T07:46:31.364Z INFO  [main] filmcraft: FilmCraft 0.20.1 (windows x86_64)
+2026-11-24T07:46:31.366Z INFO  [main] filmcraft: log file D:\.Luzzy\Tool\.skills\luzzy-craft\FilmCraft\data\Logs\filmcraft.log
+2026-11-24T07:46:31.366Z INFO  [main] filmcraft: hardware decoding: Available("Media Foundation")
+2026-11-24T07:46:31.366Z INFO  [nvenc-hevc-probe] filmcraft_platform::nvenc: no hardware HEVC encoder: no NVIDIA encoder driver
+2026-11-24T07:46:31.368Z INFO  [main] filmcraft::graphics::probe: graphics test start: default
+2026-11-24T07:46:32.252Z INFO  [main] filmcraft::graphics::probe: graphics mode default passed its test start on AMD Radeon RX 6800 XT (Vulkan, AMD proprietary driver 26.11.2 (AMD proprietary shader compiler))
+2026-11-24T07:46:32.462Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Vulkan, discrete GPU, driver AMD proprietary driver 26.11.2 (AMD proprietary shader compiler), 68 features)
+2026-11-24T07:46:32.462Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Dx12, discrete GPU, driver 32.0.21045.29003, 36 features, bus 0000:03:00.0)
+2026-11-24T07:46:32.462Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Dx12, discrete GPU, driver 32.0.21045.29003, 36 features, bus 0000:03:00.0)
+2026-11-24T07:46:32.462Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "Microsoft Basic Render Driver" (Dx12, software, driver 10.0.26100.9818, 36 features)
+2026-11-24T07:46:32.462Z INFO  [main] filmcraft_gpu::adapter: graphics adapter chosen: "AMD Radeon RX 6800 XT" (Vulkan, discrete GPU, driver AMD proprietary driver 26.11.2 (AMD proprietary shader compiler), 68 features)

@@ -1,0 +1,1 @@
+D:\.Luzzy\ComfyUI\venv\Scripts\python.exe

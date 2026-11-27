@@ -1,0 +1,5 @@
+# Kiro workspace files
+.kiro/
+
+# Piggie extension files
+.piggie/

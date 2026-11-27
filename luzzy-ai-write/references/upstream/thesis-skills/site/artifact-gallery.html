@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>输出样例 | Thesis Skills v3.5.0</title>
+    <meta name="description" content="Thesis Skills 核心输出样例展示，并额外展开 Citation Integrity、外部验证和幻觉风险评分的 JSON / Markdown / CSV 报告。从文献接入到答辩准备，每个阶段都有对应的输出文件。">
+    <link rel="stylesheet" href="editorial-theme.css">
+</head>
+<body>
+    <div class="page">
+        <div class="page-frame">
+            <a class="skip-link" href="#main-content">跳到主要内容</a>
+            <span class="frame-corner tl"></span>
+            <span class="frame-corner tr"></span>
+            <span class="frame-corner bl"></span>
+            <span class="frame-corner br"></span>
+
+            <header class="issue-bar">
+                <div class="issue-block">
+                    <span class="issue-chip">Issue 010</span>
+                    <span>output samples</span>
+                </div>
+                <div class="issue-title">
+                    <span class="issue-kicker">Thesis Skills</span>
+                    <span class="issue-note">v3.5.0 / 输出样例</span>
+                </div>
+                <div class="issue-meta">
+                    <span>showcase / cn</span>
+                    <span>2026.05</span>
+                </div>
+            </header>
+
+            <nav class="site-nav" aria-label="主导航">
+                <a class="brand-link" href="index.html">
+                    <span class="brand-mark">TS</span>
+                    <span class="brand-copy">
+                        <strong>Thesis Skills</strong>
+                        <span>输出样例</span>
+                    </span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="scenario-entry.html">场景入口</a>
+                    <a href="artifact-gallery.html" aria-current="page">输出样例</a>
+                    <a href="quickstart.html">快速上手</a>
+                    <a href="docs-home.html">文档</a>
+                    <a href="https://github.com/quzhiii/thesis-skills" class="nav-cta" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </nav>
+
+            <main id="main-content" class="editorial-main">
+                <!-- Hero -->
+                <section class="hero">
+                    <div class="hero-grid">
+                        <div class="hero-main">
+                            <div class="hero-tag">output samples</div>
+                            <h1 class="hero-title">
+                                <span class="title-line">每一步都留下</span>
+                                <span class="title-line title-strong">可检查的输出</span>
+                            </h1>
+                            <p class="hero-subtitle">从文献接入到答辩准备，每个阶段都有对应的输出文件。这里展示 7 类核心输出长什么样、怎么用，并额外展开 Citation Integrity、最终参考文献集、外部验证、幻觉风险评分和声明-引用支撑分级的 JSON / Markdown / CSV 报告。</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-primary" href="#artifacts">查看7类输出</a>
+                                <a class="btn btn-secondary" href="scenario-entry.html">去场景入口</a>
+                            </div>
+                            <div class="metric-row">
+                                <div class="metric-card">
+                                    <span class="metric-value">7 类</span>
+                                    <span class="metric-label">核心输出</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-value">JSON + Markdown + CSV</span>
+                                    <span class="metric-label">输出形态</span>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-value">可复制命令</span>
+                                    <span class="metric-label">直接运行</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <aside class="hero-side">
+                            <div class="aside-panel">
+                                <div class="aside-label">适合什么时候看</div>
+                                <ul class="editorial-list">
+                                    <li>你想知道某个阶段会生成什么文件。</li>
+                                    <li>你在判断这些输出是否值得接进自己的流程。</li>
+                                    <li>你想先看到样例，再决定要不要安装。</li>
+                                </ul>
+                            </div>
+                        </aside>
+                    </div>
+                </section>
+
+                <!-- 6个Artifact Card -->
+                <section id="artifacts" class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">01 / artifacts</div>
+                            <h2 class="section-title">7类输出，按流程顺序排列</h2>
+                        </div>
+                            <p class="section-intro">每个卡片包含输入、命令、输出路径、使用时机、边界说明和一段样例。检查报告卡片额外展示 Citation Integrity 的 compatibility JSON、rich JSON、Markdown、CSV，final reference set，CrossRef / OpenAlex / Semantic Scholar 外部核验报告，DOI/URL advisory 报告，幻觉风险评分报告，以及 claim-citation triage 报告。当前本地 HTML review surface 还包含 claim-citation P0 / P1 / P2 / P3 复核分组、issue-card 风格摘要、readiness / references / claim-citation / final-audit 深链，并保持手机窄屏可读。</p>
+                    </div>
+
+                    <div class="module-list">
+                        <!-- 01 文献接入输出 -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">01</span>
+                                <h3 class="artifact-title">文献接入输出</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">EndNote XML / Zotero / BibTeX</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 00-bib-zotero/sync_from_word.py --project-root thesis --word-file thesis.docx</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value"><code>refs-import.bib</code>, <code>citation-mapping.json</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">文献库混乱、编号漂移</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">不读文献，不生成综述</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">{
+  "citation_mapping": {
+    "[1]": {
+      "old_key": "Smith2020",
+      "new_key": "Smith2020_JMLR",
+      "status": "resolved",
+      "source": "word_footnote"
+    },
+    "[2]": {
+      "old_key": null,
+      "new_key": "Zhang2021_NeurIPS",
+      "status": "imported",
+      "source": "zotero_export"
+    }
+  },
+  "stats": {
+    "total_citations": 47,
+    "resolved": 45,
+    "ambiguous": 2
+  }
+}</pre>
+                        </article>
+
+                        <!-- 02 检查报告输出 -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">02</span>
+                                <h3 class="artifact-title">检查报告输出 / Citation Integrity</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">LaTeX 项目 + ruleset</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python run_check_once.py --project-root thesis --ruleset university-generic</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value"><code>check_references-report.json</code> + <code>citation-integrity-report.json</code> + <code>citation-integrity-report.md</code> + <code>citation-issues.csv</code> + <code>final-reference-set-report.json</code> + <code>external-verification-report.json</code> + <code>hallucination-risk-report.json</code> + <code>claim-citation-triage-report.json</code> + 其他检查报告</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">示例</span>
+                                    <span class="artifact-meta-value"><code>examples/citation-integrity-broken/</code>, <code>examples/citation-integrity-clean/</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">定稿前系统检查</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">外部核验、DOI/URL 建议、幻觉风险和 claim-citation triage 都是 evidence/advisory 层，不自动改引用或文献库；HTML 只是本地阅读面，不替代 JSON / CSV</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">{
+  "check_id": "check_references",
+  "timestamp": "2026-05-05T12:14:32",
+  "status": "BLOCK",
+  "summary": {
+    "missing_cited_keys": 1,
+    "duplicate_bib_keys": 1,
+    "warnings": 2
+  },
+  "artifacts": {
+    "compatibility_report": "reports/check_references-report.json",
+    "citation_integrity_report": "reports/citation-integrity-report.json",
+    "markdown_report": "reports/citation-integrity-report.md",
+    "csv_report": "reports/citation-issues.csv",
+    "final_reference_set": "reports/final-reference-set-report.json",
+    "external_verification": "reports/external-verification-report.json",
+    "hallucination_risk": "reports/hallucination-risk-report.json",
+    "claim_citation_triage": "reports/claim-citation-triage-report.json"
+  },
+  "external_verification": {
+    "status": "REVIEW",
+    "providers": ["CrossRef", "OpenAlex", "Semantic Scholar"],
+    "readiness_dimension": "external_verification"
+  }
+}</pre>
+                        </article>
+
+                        <!-- 03 修复预览输出 -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">03</span>
+                                <h3 class="artifact-title">修复预览输出</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">检查报告</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 24-fix-language-deep/fix_language_deep.py --project-root thesis --report reports/check_language_deep-report.json --apply false</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value">dry-run patch preview</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">确认修复方案前</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">不会静默乱改，需要显式确认</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">--- a/chapter3.tex
++++ b/chapter3.tex
+@@ -142,7 +142,7 @@
+-As shown in \cite{Wang2022_unknown}, the approach
++As shown in \cite{Wang2022_CVPR}, the approach
+ achieves competitive results.
+
+-## dry-run summary
++## preview only — no changes applied
+   files_would_change: 1
+   replacements: 1
+   mode: dry-run (pass --apply to execute)</pre>
+                        </article>
+
+                        <!-- 04 Readiness gate -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">04</span>
+                                <h3 class="artifact-title">Readiness Gate</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">所有检查报告</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 16-check-readiness/check_readiness.py --project-root thesis</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value"><code>readiness-report.json</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">提交 / 送审前最后判断</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">不判断内容质量，只检查齐备性</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">{
+  "verdict": "WARN",
+  "dimensions": {
+    "references":    { "status": "PASS", "reason": "all cite keys resolve" },
+    "language":      { "status": "WARN", "reason": "2 style warnings remain" },
+    "format":        { "status": "PASS", "reason": "labels and refs are stable" },
+    "compile":       { "status": "WARN", "reason": "skipped in demo mode" },
+    "export":        { "status": "WARN", "reason": "not produced by smoke test" },
+    "review_loop":   { "status": "WARN", "reason": "not produced by smoke test" },
+    "external_verification": {
+      "status": "WARN",
+      "reason": "metadata candidates require manual review"
+    }
+  },
+  "next_actions": [
+    "Review reports/check_language-report.json",
+    "Re-run without --skip-compile before final submission"
+  ]
+}</pre>
+                        </article>
+
+                        <!-- 05 Review handoff -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">05</span>
+                                <h3 class="artifact-title">Review Handoff</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">Word 反馈 / review diff</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 03-latex-review-diff/review_diff.py --project-root thesis</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value">review TODO artifact, advisor handoff packet</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">收到导师返修意见后</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">不自动理解自然语言意见</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">{
+  "review_todos": [
+    {
+      "id": "R3-1",
+      "location": "chapter2.tex:89",
+      "original": "The method is straightforward.",
+      "advisor_comment": "too vague — explain the trick",
+      "priority": "high",
+      "status": "open"
+    },
+    {
+      "id": "R3-2",
+      "location": "fig4_caption",
+      "original": "Figure 4: Results.",
+      "advisor_comment": "add error bars",
+      "priority": "medium",
+      "status": "open"
+    }
+  ],
+  "stats": { "total": 7, "high": 2, "medium": 3, "low": 2 }
+}</pre>
+                        </article>
+
+                        <!-- 06 Defense prep -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">06</span>
+                                <h3 class="artifact-title">Defense Prep</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">LaTeX 项目</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 17-defense-pack/generate_outline.py --project-root thesis</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value">defense outline, chapter highlights, figure inventory, candidate tables, talk notes</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">答辩前一周</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">生成底稿和清单，不是最终 PPT</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">## Defense Outline
+
+### 1. Introduction (3 min)
+- Motivation: real-time demand forecasting gap
+- Contribution: unified graph + temporal model
+
+### 2. Method (8 min)
+- 2.1 Graph construction (slide 4-6)
+- 2.2 Temporal encoder (slide 7-9)
+- Highlight: adjacency learned jointly, not pre-defined
+
+### 3. Experiments (5 min)
+- Dataset: NYC-Taxi, PeMS-BAY
+- Key figure: Fig.3 — accuracy vs. latency tradeoff
+
+### 4. Conclusion (2 min)
+ - Takeaway: 15% MAE reduction at 30% lower latency</pre>
+                        </article>
+
+                        <!-- 07 Hallucination Risk -->
+                        <article class="artifact-card">
+                            <div class="artifact-header">
+                                <span class="artifact-number">07</span>
+                                <h3 class="artifact-title">幻觉风险评分 / Hallucination Risk</h3>
+                            </div>
+                            <div class="artifact-meta">
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输入</span>
+                                    <span class="artifact-meta-value">LaTeX 项目（含 bib 文件）+ 可选的外部验证报告</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">命令</span>
+                                    <span class="artifact-meta-value"><code>python 19-check-hallucination-risk/check_hallucination_risk.py --project-root thesis --ruleset university-generic</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">输出</span>
+                                    <span class="artifact-meta-value"><code>hallucination-risk-report.json</code> + <code>high-risk-references.csv</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">示例</span>
+                                    <span class="artifact-meta-value"><code>examples/citation-hallucination-fabricated/</code>, <code>examples/citation-hallucination-field-mismatch/</code>, <code>examples/citation-hallucination-chinese-unsupported/</code></span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">使用时机</span>
+                                    <span class="artifact-meta-value">怀疑 AI 编造引用或 metadata 不可靠</span>
+                                </div>
+                                <div class="artifact-meta-row">
+                                    <span class="artifact-meta-label">边界</span>
+                                    <span class="artifact-meta-value">不使用 LLM，不自动改写引用。HIGH_RISK 是"建议人工核验"而非最终判定。中文文献标记 UNSUPPORTED。</span>
+                                </div>
+                            </div>
+                            <pre class="artifact-sample">{
+  "module": "citation_hallucination_risk",
+  "version": "3.0",
+  "status": "HIGH_RISK",
+  "summary": {
+    "entries_considered": 6,
+    "pass_entries": 3,
+    "review_entries": 1,
+    "high_risk_entries": 1,
+    "unsupported_entries": 1
+  },
+  "entries": [
+    {
+      "citation_key": "zimmermann2025fake",
+      "risk_label": "HIGH_RISK",
+      "hallucination_risk_score": 0.75,
+      "external_match_status": "NO_CANDIDATE",
+      "recommended_action": "No credible match was found."
+    }
+  ]
+}</pre>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Before/After -->
+                <section id="before-after" class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">02 / before after</div>
+                            <h2 class="section-title">前后对比示例</h2>
+                        </div>
+                        <p class="section-intro">这组对比展示 Thesis Skills 处理前后的状态差异：原始论文材料通常是什么状态，以及经过 thesis-skills 整理后会变成什么。</p>
+                    </div>
+                    <div class="compare-grid">
+                        <article class="compare-panel before">
+                            <div class="compare-label">Before</div>
+                            <h3 class="compare-title">原始论文材料通常是什么状态</h3>
+                            <ul class="editorial-list">
+                                <li>文献编号漂移，Word 和 LaTeX 对不上。</li>
+                                <li>编译日志难读，报错信息埋在几百行输出里。</li>
+                                <li>格式检查靠人工，一条一条对着学校规范看。</li>
+                                <li>导师反馈分散在邮件、Word 批注、微信里。</li>
+                                <li>答辩材料散在正文里，做 PPT 前要花一天整理。</li>
+                            </ul>
+                        </article>
+                        <article class="compare-panel">
+                            <div class="compare-label">After</div>
+                            <h3 class="compare-title">经过 thesis-skills 整理后会变成什么</h3>
+                            <ul class="editorial-list">
+                                <li><strong>citation mapping</strong>：编号和来源一一对应，可追踪。</li>
+                                <li><strong>structured check reports</strong>：Citation Integrity JSON / Markdown / CSV 加上其他检查报告，定位问题到行号。</li>
+                                <li><strong>dry-run fixes</strong>：先看改什么，确认后再应用。</li>
+                                <li><strong>readiness gate</strong>：提交前跑一遍，知道还差什么。</li>
+                                <li><strong>defense packet</strong>：大纲、要点、图表清单一次生成；不是自动生成答辩成品。</li>
+                            </ul>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Closing CTA -->
+                <section class="section">
+                    <div class="cta-panel">
+                        <div class="panel-label">next steps</div>
+                        <h2 class="spotlight-title">选一个入口继续</h2>
+                        <p class="spotlight-text">看完样例后，你可以去快速上手跑一遍，或者从场景入口找到最适合你的起点。</p>
+                        <div class="cta-actions">
+                            <a class="btn btn-primary" href="quickstart.html">去快速上手</a>
+                            <a class="btn btn-secondary" href="scenario-entry.html">去场景入口</a>
+                            <a class="btn btn-ghost" href="index.html">返回首页</a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="page-footer">
+                <span>Thesis Skills / v3.5.0 / output samples</span>
+                <span>7 outputs / one bounded chain</span>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

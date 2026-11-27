@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis Skills v3.5.0 | 把论文收尾变成一组可检查的文件</title>
+    <meta name="description" content="Thesis Skills v3.5.0 是一条确定性 CLI 工作流：文献接入、Word/LaTeX 交接、检查修复、readiness gate、答辩前整理，以及 Citation Integrity、外部验证、幻觉风险评分、claim-citation 梳理和最终参考文献集。每条能力都对应真实入口和可检查 artifact。">
+    <link rel="stylesheet" href="editorial-theme.css">
+</head>
+<body>
+    <div class="page">
+        <div class="page-frame">
+            <span class="frame-corner tl"></span>
+            <span class="frame-corner tr"></span>
+            <span class="frame-corner bl"></span>
+            <span class="frame-corner br"></span>
+
+            <header class="issue-bar">
+                <div class="issue-block">
+                    <span class="issue-chip">Issue 010</span>
+                    <span>stable public story</span>
+                </div>
+                <div class="issue-title">
+                    <span class="issue-kicker">Thesis Skills</span>
+                    <span class="issue-note">v3.5.0</span>
+                </div>
+                <div class="issue-meta">
+                    <span>product / cn</span>
+                    <span>2026.05</span>
+                </div>
+            </header>
+
+            <nav class="site-nav" aria-label="主导航">
+                <a class="brand-link" href="index.html">
+                    <span class="brand-mark">TS</span>
+                    <span class="brand-copy">
+                        <strong>Thesis Skills</strong>
+                        <span>product home</span>
+                    </span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" aria-current="page">首页</a>
+                    <a href="scenario-entry.html">场景入口</a>
+                    <a href="artifact-gallery.html">输出样例</a>
+                    <a href="quickstart.html">快速上手</a>
+                    <a href="docs-home.html">文档</a>
+                    <a href="https://github.com/quzhiii/thesis-skills" class="nav-cta" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </nav>
+
+            <main class="editorial-main">
+                <!-- 第一屏：Hero -->
+                <section class="hero">
+                    <div class="hero-grid">
+                        <div class="hero-main">
+                            <div class="hero-tag">Thesis Skills v3.5.0 · CLI-first · MIT · Python 3.10+</div>
+                            <h1 class="hero-title">
+                                <span class="title-line">把论文收尾</span>
+                                <span class="title-line title-strong">变成一组</span>
+                                <span class="title-line">可检查的文件</span>
+                            </h1>
+                            <p class="hero-subtitle">文献接入、Word/LaTeX 交接、检查修复、readiness gate、答辩前整理，以及 Citation Integrity、最终参考文献集、外部验证、幻觉风险评分和声明-引用支撑分级，一条确定性 CLI 工作流。</p>
+                            <div class="hero-actions">
+                                <a class="btn btn-primary" href="quickstart.html">3 分钟跑通示例 →</a>
+                                <a class="btn btn-secondary" href="artifact-gallery.html">查看真实输出 →</a>
+                                <a class="btn btn-ghost" href="scenario-entry.html">按论文阶段进入 →</a>
+                            </div>
+                        </div>
+                        <div class="hero-side">
+                            <div class="terminal-block"><span class="terminal-prompt">$</span> python run_check_once.py \
+    --project-root examples/minimal-latex-project \
+    --ruleset university-generic \
+    --skip-compile
+
+<span class="terminal-output">reports/
+├── check_bib_quality-report.json
+├── check_references-report.json
+├── citation-integrity-report.json
+├── citation-integrity-report.md
+├── citation-issues.csv
+├── check_language-report.json
+├── check_language_deep-report.json
+├── check_format-report.json
+├── check_content-report.json
+├── final-reference-set-report.json
+├── external-verification-report.json
+├── hallucination-risk-report.json
+├── high-risk-references.csv
+├── claim-citation-triage-report.json
+├── readiness-report.json
+└── run-summary.json</span>
+
+<span class="terminal-comment"># readiness-report.json 摘要</span>
+<span class="terminal-output">verdict: WARN
+references: PASS   (all cite keys resolve)
+language:   WARN   (2 style warnings remain)
+format:     PASS   (labels and refs are stable)
+compile:    WARN   (skipped in demo mode)</span></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 第二屏：三类用户入口 -->
+                <section class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">01 / entry points</div>
+                            <h2 class="section-title">你属于哪一类</h2>
+                        </div>
+                        <p class="section-intro">三种入口，按你当前的论文阶段选择。</p>
+                    </div>
+                    <div class="user-type-grid">
+                        <a href="scenario-entry.html" class="user-type-card">
+                            <div class="user-type-icon">Writing</div>
+                            <div class="user-type-title">我正在写论文</div>
+                            <div class="user-type-desc">按阶段找流程：文献整理、Word 转 LaTeX、检查修复、导师审阅交接。</div>
+                            <div class="user-type-action">按阶段找流程 →</div>
+                        </a>
+                        <a href="submission-prep.html" class="user-type-card">
+                            <div class="user-type-icon">Submitting</div>
+                            <div class="user-type-title">我准备提交/送审</div>
+                            <div class="user-type-desc">看 readiness gate 和 final packet：格式检查、语言检查、提交清单。</div>
+                            <div class="user-type-action">看 readiness gate →</div>
+                        </a>
+                        <a href="https://github.com/quzhiii/thesis-skills/blob/main/90-rules/THESIS_RULE_PACKS.md" class="user-type-card" target="_blank" rel="noopener">
+                            <div class="user-type-icon">Extending</div>
+                            <div class="user-type-title">我想改造/贡献规则包</div>
+                            <div class="user-type-desc">看 rule pack 和模块结构：创建学校/期刊规则包、lint、schema、scorecard、导出交接包。</div>
+                            <div class="user-type-action">看规则包结构 →</div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- 第三屏：核心workflow流程 -->
+                <section class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">02 / workflow</div>
+                            <h2 class="section-title">六步工作流</h2>
+                        </div>
+                        <p class="section-intro">每一步都有明确的输入、动作、输出和边界。</p>
+                    </div>
+                    <div class="workflow-chain">
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">01</div>
+                            <div class="workflow-step-name">Intake</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> Zotero / EndNote / Word</div>
+                                <div><strong>动作</strong> 导入、预检、去重</div>
+                                <div><strong>输出</strong> 稳定 refNNN 映射库</div>
+                                <div><strong>边界</strong> 不生成引用文本</div>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">02</div>
+                            <div class="workflow-step-name">Convert</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> Word .docx / LaTeX 项目</div>
+                                <div><strong>动作</strong> Word→LaTeX 或 LaTeX→Word</div>
+                                <div><strong>输出</strong> 迁移后的项目 + 限制报告</div>
+                                <div><strong>边界</strong> 不保证 100% 格式保留</div>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">03</div>
+                            <div class="workflow-step-name">Check</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> LaTeX 项目 + 规则包</div>
+                                <div><strong>动作</strong> 引用、语言、格式、内容检查</div>
+                                <div><strong>输出</strong> JSON 检查报告</div>
+                                <div><strong>边界</strong> 只检查规则包内规则</div>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">04</div>
+                            <div class="workflow-step-name">Fix Preview</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> 检查报告</div>
+                                <div><strong>动作</strong> 生成 dry-run 修复补丁</div>
+                                <div><strong>输出</strong> 补丁预览 + 修改清单</div>
+                                <div><strong>边界</strong> 不自动应用，先预览</div>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">05</div>
+                            <div class="workflow-step-name">Gate</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> 全部检查报告</div>
+                                <div><strong>动作</strong> 汇总 readiness 判断</div>
+                                <div><strong>输出</strong> PASS / WARN / BLOCK</div>
+                                <div><strong>边界</strong> 不替代导师最终确认</div>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="workflow-step-num">06</div>
+                            <div class="workflow-step-name">Defense</div>
+                            <div class="workflow-step-io">
+                                <div><strong>输入</strong> 通过 gate 的项目</div>
+                                <div><strong>动作</strong> 大纲、图表清单、讲稿备注</div>
+                                <div><strong>输出</strong> defense pack</div>
+                                <div><strong>边界</strong> 不自动生成最终 PPT</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 第四屏：真实artifact预览 -->
+                <section class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">03 / artifacts</div>
+                            <h2 class="section-title">真实输出样例</h2>
+                        </div>
+                        <p class="section-intro">每条工作流都产出可检查的机器可读 artifact。本地 HTML 层会把 claim-citation P0 / P1 / P2 / P3 复核分组、issue-card 风格摘要和 readiness / references / claim-citation / final-audit 深链呈现出来，但不替代 JSON / CSV。</p>
+                    </div>
+                    <div class="artifact-preview-grid">
+                        <div class="artifact-preview-card">
+                            <div class="artifact-preview-label">readiness-report.json</div>
+                            <div class="artifact-preview-sample">{
+  "verdict": "WARN",
+  "dimensions": {
+    "references": { "status": "PASS" },
+    "language":   { "status": "WARN",
+      "details": "2 style warnings" },
+    "format":     { "status": "PASS" },
+    "compile":    { "status": "WARN",
+      "details": "skipped in demo" }
+  },
+  "next_actions": [
+    "Review check_language-report.json",
+    "Re-run without --skip-compile"
+  ]
+}</div>
+                            <a href="artifact-gallery.html" class="card-link" style="margin-top: 14px; display: inline-flex;">查看完整解释 →</a>
+                        </div>
+                        <div class="artifact-preview-card">
+                            <div class="artifact-preview-label">check_language-report.json</div>
+                            <div class="artifact-preview-sample">{
+  "rule_set": "university-generic",
+  "checks": [
+    {
+      "id": "lang-001",
+      "type": "passive_voice",
+      "severity": "warn",
+      "message": "Possible passive voice",
+      "location": "chapter3.tex:42"
+    },
+    {
+      "id": "lang-003",
+      "type": "weasel_word",
+      "severity": "warn",
+      "message": "'very' is vague",
+      "location": "chapter2.tex:18"
+    }
+  ],
+  "summary": { "pass": 12, "warn": 2, "block": 0 }
+}</div>
+                            <a href="artifact-gallery.html" class="card-link" style="margin-top: 14px; display: inline-flex;">查看完整解释 →</a>
+                        </div>
+                        <div class="artifact-preview-card">
+                            <div class="artifact-preview-label">defense-outline.md</div>
+                            <div class="artifact-preview-sample"># Defense Outline
+
+## 1. Introduction (5 min)
+- Problem background
+- Key contributions
+
+## 2. Methodology (8 min)
+- Framework overview
+- Validation strategy
+
+## 3. Results (10 min)
+- Figure 3.2: accuracy curve
+- Table 4.1: comparison
+
+## 4. Conclusion (2 min)
+- Summary & future work
+
+## Q&A Prep
+- Limitation acknowledgment</div>
+                            <a href="artifact-gallery.html" class="card-link" style="margin-top: 14px; display: inline-flex;">查看完整解释 →</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 第五屏：Boundary block -->
+                <section class="section">
+                    <div class="section-head">
+                        <div class="section-heading">
+                            <div class="section-code">04 / boundaries</div>
+                            <h2 class="section-title">它有边界，所以才可信</h2>
+                        </div>
+                    </div>
+                    <div class="boundary-block">
+                        <p class="section-intro">Thesis Skills 明确告诉你它不会做什么。边界清楚，期望才能对齐。</p>
+                        <ul class="boundary-list">
+                            <li class="boundary-item">
+                                <div class="boundary-content">
+                                    <strong>不生成论文正文</strong>
+                                    <span>只检查格式、结构和引用，不生产学术内容。</span>
+                                </div>
+                            </li>
+                            <li class="boundary-item">
+                                <div class="boundary-content">
+                                    <strong>不替代导师判断</strong>
+                                    <span>Readiness gate 是机器预检，最终提交决定权在你和导师。</span>
+                                </div>
+                            </li>
+                            <li class="boundary-item">
+                                <div class="boundary-content">
+                                    <strong>不保证所有学校规则</strong>
+                                    <span>提供 university-generic 规则包，具体学校规则需要你自己扩展或确认。</span>
+                                </div>
+                            </li>
+                            <li class="boundary-item">
+                                <div class="boundary-content">
+                                    <strong>不自动完成最终 PPT</strong>
+                                    <span>Defense pack 生成大纲和图表清单，PPT 需要你手动制作。</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- 第六屏：Closing CTA -->
+                <section class="section">
+                    <div class="cta-panel">
+                        <div class="section-heading" style="margin-bottom: 18px;">
+                            <div class="section-code">05 / next step</div>
+                            <h2 class="section-title" style="max-width: none;">开始用</h2>
+                        </div>
+                        <p class="section-intro" style="margin-bottom: 20px;">选一个入口，跑一次示例，看输出文件长什么样。</p>
+                        <div class="cta-actions">
+                            <a class="btn btn-primary" href="scenario-entry.html">去场景入口 →</a>
+                            <a class="btn btn-secondary" href="quickstart.html">去快速上手 →</a>
+                            <a class="btn btn-ghost" href="https://github.com/quzhiii/thesis-skills" target="_blank" rel="noopener">查看 GitHub →</a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="page-footer">
+                <span>Thesis Skills / v3.5.0</span>
+                <span>deterministic thesis workflows / bounded artifacts / rule packs</span>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

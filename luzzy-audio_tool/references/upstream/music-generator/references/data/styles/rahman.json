@@ -1,0 +1,9 @@
+{
+  "name": "rahman",
+  "note": "A.R. Rahman style: lush strings over the melody, choral voices, counterpoint, a leitmotif line",
+  "roles_add": {
+    "pad": ["slow_strings"],
+    "lift": ["violin"],
+    "chorus": ["choir_formant"]
+  }
+}

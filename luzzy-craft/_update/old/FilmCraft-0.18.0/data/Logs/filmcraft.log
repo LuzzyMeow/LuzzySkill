@@ -1,0 +1,12 @@
+2026-11-07T14:29:43.917Z INFO  [main] filmcraft: FilmCraft 0.14.0 (windows x86_64)
+2026-11-07T14:29:43.917Z INFO  [main] filmcraft: log file D:\.Luzzy\Tool\FilmCraft\data\Logs\filmcraft.log
+2026-11-07T14:29:43.917Z INFO  [main] filmcraft: hardware decoding: Available("Media Foundation")
+2026-11-07T14:29:43.917Z INFO  [nvenc-hevc-probe] filmcraft_platform::nvenc: no hardware HEVC encoder: no NVIDIA encoder driver
+2026-11-07T14:29:44.371Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Vulkan, discrete GPU, driver AMD proprietary driver 26.10.1 (AMD proprietary shader compiler), 68 features)
+2026-11-07T14:29:44.371Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Dx12, discrete GPU, driver 32.0.21045.16010, 36 features, bus 0000:03:00.0)
+2026-11-07T14:29:44.371Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "AMD Radeon RX 6800 XT" (Dx12, discrete GPU, driver 32.0.21045.16010, 36 features, bus 0000:03:00.0)
+2026-11-07T14:29:44.371Z INFO  [main] filmcraft_gpu::adapter: graphics adapter available: "Microsoft Basic Render Driver" (Dx12, software, driver 10.0.26100.9711, 36 features)
+2026-11-07T14:29:44.371Z INFO  [main] filmcraft_gpu::adapter: graphics adapter chosen: "AMD Radeon RX 6800 XT" (Vulkan, discrete GPU, driver AMD proprietary driver 26.10.1 (AMD proprietary shader compiler), 68 features)
+2026-11-07T14:30:01.439Z INFO  [filmcraft-frames-3] filmcraft_platform::media_foundation::gpu: hardware decoding: Direct3D 11 device on AMD Radeon RX 6800 XT
+2026-11-07T14:30:01.506Z INFO  [filmcraft-frames-3] filmcraft_platform::media_foundation: hardware decoding: Microsoft H264 Video Decoder MFT on AMD Radeon RX 6800 XT
+2026-11-07T14:30:01.708Z WARN  [decode-0] filmcraft_platform::hybrid: Media Foundation H.264 failed (decode error: in-band parameter sets differ from the sample entry); continuing with the software decoder
